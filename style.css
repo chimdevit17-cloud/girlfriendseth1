@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    background: linear-gradient(135deg,#0a0a0a 0%,#1a0a2e 50%,#0f0f0f 100%);
+    overflow:hidden;
+    font-family:Arial, sans-serif;
+    color: #fff;
+}
+
+/* Dark theme (toggleable) */
+.dark{
+    background: #0b0b0b !important;
+    color: #e6e6e6 !important;
+}
+
+.love{
+    position:absolute;
+    color:white;
+    font-size:22px;
+    text-shadow:0 0 10px #00ffff;
+    animation: float 10s linear infinite;
+}
+
+img{
+    position:absolute;
+    width:120px;
+    border-radius:12px;
+    animation: float 12s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    to{
+        transform:translateY(-100vh);
+        opacity:1;
+    }
+}
+
